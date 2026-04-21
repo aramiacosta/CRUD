@@ -1,0 +1,42 @@
+/* Color Rosa Personalizado */
+:root {
+    --rosa-principal: #ff69b4; 
+    --rosa-suave: #fce4ec;
+}
+
+/*Titulo y bordes*/
+.text-pink {
+    color: var(--rosa-principal);
+}
+
+.bg-pink {
+    background-color: var(--rosa-principal);
+}
+
+.border-pink {
+    border-color: var(--rosa-principal);
+}
+
+/* Botón personalizado */
+.btn-pink {
+    background-color: var(--rosa-principal);
+    color: white;
+    border: none;
+}
+
+    .btn-pink:hover {
+        background-color: #ff4081;
+        color: white;
+    }
+
+/* Tabla con encabezado rosa */
+.table-dark th {
+    background-color: var(--rosa-principal);
+    border-color: var(--rosa-principal);
+    color: white;
+}
+
+/* Fila resaltada al pasar el ratón */
+.table-hover tbody tr:hover {
+    background-color: var(--rosa-suave);
+}
